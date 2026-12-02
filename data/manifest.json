@@ -1,0 +1,23 @@
+{
+  "schema_version": "1",
+  "fetched_at_utc": "2026-12-02T17:37:58Z",
+  "request_url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=spkid%2Cfull_name%2Cpdes%2Cepoch%2Ca%2Ce%2Cq%2Ci%2Com%2Cw&full-prec=1&sb-kind=a&sb-class=TNO&sb-cdata=%7B%22AND%22%3A%5B%22q%7CGT%7C30%22%5D%7D",
+  "query_params": {
+    "fields": "spkid,full_name,pdes,epoch,a,e,q,i,om,w",
+    "full-prec": "1",
+    "sb-kind": "a",
+    "sb-class": "TNO",
+    "sb-cdata": "{\"AND\":[\"q|GT|30\"]}"
+  },
+  "record_count": 2,
+  "valid_record_count": 2,
+  "invalid_record_count": 0,
+  "content_hash_sha256": "713633fc5c7d7cd69fd7a8acd45cdb31288ed94f46a676b531b831cf2170d4eb",
+  "catalogue_db_path": "C:\\Users\\Student\\OneDrive\\Documents\\Personal projects\\Planet-Nine-Evidence-Analyser\\data\\snapshots\\catalogue.db",
+  "raw_snapshot_path": null,
+  "tool_versions": {
+    "planet_nine_evidence_analyser": "0.1.0",
+    "python": "3.13.7",
+    "platform": "Windows-11-10.0.26200-SP0"
+  }
+}

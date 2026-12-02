@@ -15,6 +15,9 @@ from planet_nine.pipeline.sbdb_client import (
     build_catalogue_query_params,
     parse_sbdb_response,
 )
+from planet_nine.pipeline.manifest import SnapshotManifest, write_manifest
+from planet_nine.pipeline.refresh import refresh_catalogue
+from planet_nine.pipeline.store import CatalogueStore, open_default_store
 from planet_nine.pipeline.validate import (
     RecordValidationIssue,
     partition_valid_records,
@@ -22,6 +25,7 @@ from planet_nine.pipeline.validate import (
 )
 
 __all__ = [
+    "CatalogueStore",
     "CATALOGUE_FIELD_LIST",
     "PRESETS_BY_NAME",
     "CataloguePreset",
@@ -35,5 +39,9 @@ __all__ = [
     "parse_sbdb_response",
     "partition_valid_records",
     "record_matches_preset",
+    "refresh_catalogue",
+    "SnapshotManifest",
     "validate_record",
+    "write_manifest",
+    "open_default_store",
 ]

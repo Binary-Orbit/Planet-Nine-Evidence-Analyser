@@ -33,7 +33,7 @@ Future pipeline runs will write `data/manifest.json` containing at minimum:
 - Record count and content hash
 - Tool versions (Python package, dependency pins)
 
-Until the pipeline ships, no snapshot files are committed; only this policy and directory placeholders are present.
+Operational steps are in [`pipeline.md`](pipeline.md). Generated snapshots are local by default; you may commit `data/manifest.json` when pinning a reproducible catalogue state.
 
 ## Comparisons to the literature
 

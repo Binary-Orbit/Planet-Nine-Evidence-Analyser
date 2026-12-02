@@ -4,6 +4,7 @@ import uvicorn
 from fastapi import FastAPI
 
 from planet_nine import FRAME_J2000_ECLIPTIC
+from planet_nine_api.routes.objects import router as objects_router
 
 app = FastAPI(
     title="Planet Nine Evidence Analyser",
@@ -13,6 +14,8 @@ app = FastAPI(
     ),
     version="0.1.0",
 )
+
+app.include_router(objects_router)
 
 
 @app.get("/health")
